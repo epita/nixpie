@@ -12,5 +12,9 @@
         ${xdg-utils}/bin/xdg-open "$(find "${python3.doc}" -maxdepth 5 -name index.html)" >/dev/null 2>/dev/null </dev/null & disown
       '')
     ];
+
+    cri.packages.pkgs.codium.extensions = with pkgs.vscode-extensions; [
+      ms-python.python
+    ];
   };
 }
